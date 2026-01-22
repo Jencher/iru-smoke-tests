@@ -1,0 +1,53 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# Logs
+# =========================
+*.log
+test_automation.log
+
+# =========================
+# Test artifacts
+# =========================
+screenshots/
+test_results/
+allure-results/
+allure-report/
+
+# =========================
+# WebDriver binaries
+# =========================
+chromedriver
+geckodriver
+msedgedriver
+
+# =========================
+# IDEs / Editors
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Coverage / reports
+# =========================
+.coverage
+htmlcov/
